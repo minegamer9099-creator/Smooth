@@ -1,0 +1,63 @@
+{
+ "name": "Simply Optimized & Up to Date",
+ "minecraft": "1.16.5",
+ "fabricLoader": "0.18.4",
+ "files": [
+  {
+   "path": "mods/lithium-fabric-mc1.16.5-0.6.6.jar",
+   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/mc1.16.5-0.6.6/lithium-fabric-mc1.16.5-0.6.6.jar",
+   "size": 349400,
+   "sha1": "ff9416b228333b481cdc98ec50c5f9944225d16b",
+   "sha512": "bb2dd085a6c5fcf86ba9a63d680fb5144a5788efe9c00a9417d978722dbb84163e47bb545c310869647924dad89bcfe2bbe04cd64476b304eada914083e5c094"
+  },
+  {
+   "path": "mods/sodium-fabric-mc1.16.5-0.2.0+build.4.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/mc1.16.5-0.2.0/sodium-fabric-mc1.16.5-0.2.0%2Bbuild.4.jar",
+   "size": 507710,
+   "sha1": "bf03460f1f82f355d1fe23a27ee81c3ed24e54dc",
+   "sha512": "de0ec6cc85a9b90a4a2dc43ca81db962691cb95362bde8db54115c8fadf257d97fc05267832b14f2e576af4743dfde9d79e3deeea0b46b2685085fa1e21d50ee"
+  },
+  {
+   "path": "mods/enhancedblockentities-0.4--1.16.x.jar",
+   "url": "https://cdn.modrinth.com/data/OVuFYfre/versions/0.4/enhancedblockentities-0.4--1.16.x.jar",
+   "size": 247198,
+   "sha1": "5b815b595ac5e40123845e1bb03c95392ad1a7dd",
+   "sha512": "baa978ba883afa5b5af5961c673816700c97e50fe71964e6c0fffb9041282ac714d84319508fed58b18f5b4d56d0acb3f1d14a6faed7f62d20d9b00fa4c9a35d"
+  },
+  {
+   "path": "mods/ferritecore-2.1.1-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/3UkWIj4a/ferritecore-2.1.1-fabric.jar",
+   "size": 109960,
+   "sha1": "d099bf16b03666705173120d933facd0c0f33e44",
+   "sha512": "77881a04bc28fc409da30dd469fb59d2aae56baad667fe7a811d9b14ce0c255f6a1e5d67d26fb9c0527ba0e28522f073f12a0102f4ea9490bf80492311046422"
+  },
+  {
+   "path": "mods/modernfix-fabric-5.18.0+mc1.16.5.jar",
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/mDqpjmKe/modernfix-fabric-5.18.0%2Bmc1.16.5.jar",
+   "size": 614422,
+   "sha1": "a9971e7a3c7652409747a2daf23245a90703cf4d",
+   "sha512": "49ef4748b0e5771ddeea36bccbc9250081a5fcc910af2ef92734054ea6e01ac57f38c46590ff03db74f8bc3089e00c0ce72c88f5b672f277bfe7a47707499194"
+  },
+  {
+   "path": "mods/cloth-config-4.17.101-fabric.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/xMTUxQCV/cloth-config-4.17.101-fabric.jar",
+   "size": 1117847,
+   "sha1": "0c1311b8657bcde82b8cc755e9a5da5479a8e984",
+   "sha512": "fdfb4000999e1b443a8770377b5004b536d685c6e9be7f68428f2666d8f4b3606aaf0218fb292c1de25816fc6e9bb8b548f47fdae341e5adee525ada4dfa2ab8"
+  },
+  {
+   "path": "mods/fabric-api-0.42.0+1.16.jar",
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/0.42.0%2B1.16/fabric-api-0.42.0%2B1.16.jar",
+   "size": 1090414,
+   "sha1": "54970c87bc1cf0bb93df57ec3a0b3bbb67c7ab0c",
+   "sha512": "20defa796ea605fbad3285a7216c3bf8ac88bffbd0eee997c77e49dd6fbcf86631ef4ab75ab571d3d402181d1aa5c2bd945985a5119b411ef014b31c4ee1a5fb"
+  },
+  {
+   "path": "mods/entityculling-fabric-mc1.16.5-1.5.2.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/1.5.2-fabric-1.16/entityculling-fabric-mc1.16.5-1.5.2.jar",
+   "size": 44133,
+   "sha1": "d511d96a29e8054b2835d05814b1d65ba91d55c4",
+   "sha512": "843a8630cf9038eb2c2ebd9f6249e0bf6dbadb92ce3dfbbd55e2e768b820942e70ab1cde2019c43b72d69a859b8fd1cb1c54c90097499e12f098b724256a3bf2"
+  }
+ ]
+}
